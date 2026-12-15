@@ -304,6 +304,7 @@
                 let h2Check = false;
                 let pSpecialCheck = false;
                 let linkCheck = false;
+                let audioCheck = false;
                 let linkVar = "none";
                 let specialP;
                 let specialA;
@@ -370,7 +371,19 @@
                                     console.log("text added to special paragraph");
                                 }
                             }
-                        }else{
+                        }else if(audioCheck == true){
+                            console.log("audio check true");
+                            
+                            console.log("creating audio element: " + paragraph);
+                            const audio = document.createElement("audio");
+                            audio.src = "../media/winterBlogs" + paragraph;
+                            audio.controls = true;
+                            audio.load();
+                            audio.type = "audio/mp3";
+                            audioCheck = false;
+
+                            mainContent.appendChild(audio);
+                        } else{
 
                             // checks for special formatting indicator, exits if present, 
                             // otherwise creates a new paragraph with the text content of the current paragraph
@@ -379,7 +392,9 @@
                             } else if (paragraph === "START P"){
                                 pSpecialCheck = true;
                                 specialP = document.createElement("p");
-                            } else{
+                            } else if (paragraph === "START AUDIO"){
+                                audioCheck = true;
+                            } else {
                                 console.log("normal paragraph added");
 
                                 // Case: no special formatting
