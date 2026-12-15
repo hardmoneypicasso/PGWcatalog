@@ -1,6 +1,20 @@
 {
     "posts":[
-        {
+    {
+    "title":"placeholder",
+    "postID":"Winter 2026",
+    "pubDate":"12/21/2026",
+    "author":"Peter White",
+    "postStatus":"publish",
+    "preface":"Winter, 2026",
+    "content":["placeholder",
+
+        "START AUDIO",
+        "../media/sample.mp3",
+        "PLACEHOLDER"]
+    },
+    
+    {
     "title":"Summer Slows to Fall",
     "postID":"Fall 2026",
     "pubDate":"9/22/2026",
