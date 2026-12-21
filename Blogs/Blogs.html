@@ -199,9 +199,9 @@
                 // UNDER CONS --- ATTEMPTS TO UPDATE STATE FOR EASE OF NAVIGATION, BUT DOESN'T WORK YET
                 
                 // MAIN FUNCTION --- FETCHES JSON LIST OF BLOGS AND POPULATES THE PAGE WITH IT
-                const state = "blogs";
-                const url = "blogs";
-                history.pushState(state, "", url);
+                // const state = "blogs";
+                // const url = "blogs";
+                // history.pushState(state, "", url);
                 
                 console.log("fetching catalog");
                 const requestURL =
@@ -409,12 +409,12 @@
                 });
 
                 // updates breadcrumb
-                // const bc = document.querySelector("#breadcrumbOrderedList");
-                // const newbc = document.createElement("li");
-                // newbc.textContent = obj.postID;
-                // bc.appendChild(newbc);
+                const bc = document.querySelector("#breadcrumbOrderedList");
+                const newbc = document.createElement("li");
+                newbc.textContent = obj.postID;
+                bc.appendChild(newbc);
                 
-                // console.log("Post opened: " + ID);
+                console.log("Post opened: " + ID);
 
                 // ADDING POPSTATE LISTENER, NOT DONE YET
 
